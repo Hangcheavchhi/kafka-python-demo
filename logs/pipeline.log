@@ -1,0 +1,800 @@
+2026-12-05 22:17:34,825 | INFO | =======================================================
+2026-12-05 22:17:34,828 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 22:17:34,829 | INFO | =======================================================
+2026-12-05 22:17:42,612 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 22:17:42,613 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 22:17:42,615 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 22:17:42,616 | INFO | PIPELINE VALIDATION
+2026-12-05 22:17:42,616 | INFO | Raw orders: 6
+2026-12-05 22:17:42,617 | INFO | Staging orders: 6
+2026-12-05 22:17:42,617 | INFO | Dimension customers: 4
+2026-12-05 22:17:42,617 | INFO | Fact orders: 6
+2026-12-05 22:17:42,617 | INFO | Validation passed.
+2026-12-05 22:17:42,618 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 22:17:42,618 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 22:24:55,561 | INFO | =======================================================
+2026-12-05 22:24:55,561 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 22:24:55,564 | INFO | =======================================================
+2026-12-05 22:24:55,749 | ERROR | ETL PIPELINE FAILED
+Traceback (most recent call last):
+  File "D:\data-engineering\kafka-python-demo\run_pipeline.py", line 131, in main
+    with psycopg.connect(
+         ~~~~~~~~~~~~~~~^
+        **DB_CONFIG,
+        ^^^^^^^^^^^^
+    ) as conn:
+    ^
+  File "D:\data-engineering\kafka-env\Lib\site-packages\psycopg\connection.py", line 134, in connect
+    raise new_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+password retrieved from file "C:\Users\User\AppData\Roaming/postgresql/pgpass.conf"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+password retrieved from file "C:\Users\User\AppData\Roaming/postgresql/pgpass.conf"
+- host: 'localhost', port: 5432, hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+password retrieved from file "C:\Users\User\AppData\Roaming/postgresql/pgpass.conf"
+2026-12-05 22:25:26,637 | INFO | =======================================================
+2026-12-05 22:25:26,638 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 22:25:26,638 | INFO | =======================================================
+2026-12-05 22:25:26,703 | ERROR | ETL PIPELINE FAILED
+Traceback (most recent call last):
+  File "D:\data-engineering\kafka-python-demo\run_pipeline.py", line 131, in main
+    with psycopg.connect(
+         ~~~~~~~~~~~~~~~^
+        **DB_CONFIG
+        ^^^^^^^^^^^
+    ) as conn:
+    ^
+  File "D:\data-engineering\kafka-env\Lib\site-packages\psycopg\connection.py", line 134, in connect
+    raise new_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+password retrieved from file "C:\Users\User\AppData\Roaming/postgresql/pgpass.conf"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+password retrieved from file "C:\Users\User\AppData\Roaming/postgresql/pgpass.conf"
+- host: 'localhost', port: 5432, hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+password retrieved from file "C:\Users\User\AppData\Roaming/postgresql/pgpass.conf"
+2026-12-05 22:29:52,136 | INFO | =======================================================
+2026-12-05 22:29:52,136 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 22:29:52,136 | INFO | =======================================================
+2026-12-05 22:29:52,188 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 22:29:52,190 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 22:29:52,192 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 22:29:52,193 | INFO | PIPELINE VALIDATION
+2026-12-05 22:29:52,193 | INFO | Raw orders: 6
+2026-12-05 22:29:52,194 | INFO | Staging orders: 6
+2026-12-05 22:29:52,194 | INFO | Dimension customers: 4
+2026-12-05 22:29:52,195 | INFO | Fact orders: 6
+2026-12-05 22:29:52,195 | INFO | Validation passed.
+2026-12-05 22:29:52,200 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 22:29:52,202 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 22:35:56,661 | INFO | =======================================================
+2026-12-05 22:35:56,661 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 22:35:56,661 | INFO | =======================================================
+2026-12-05 22:35:56,717 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 22:35:56,718 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 22:35:56,720 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 22:35:56,720 | INFO | PIPELINE VALIDATION
+2026-12-05 22:35:56,720 | INFO | Raw orders: 6
+2026-12-05 22:35:56,720 | INFO | Staging orders: 6
+2026-12-05 22:35:56,721 | INFO | Dimension customers: 4
+2026-12-05 22:35:56,721 | INFO | Fact orders: 6
+2026-12-05 22:35:56,721 | INFO | Validation passed.
+2026-12-05 22:35:56,723 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 22:35:56,723 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 22:36:27,072 | INFO | =======================================================
+2026-12-05 22:36:27,072 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 22:36:27,073 | INFO | =======================================================
+2026-12-05 22:36:27,122 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 22:36:27,123 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 22:36:27,125 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 22:36:27,125 | INFO | PIPELINE VALIDATION
+2026-12-05 22:36:27,126 | INFO | Raw orders: 6
+2026-12-05 22:36:27,126 | INFO | Staging orders: 6
+2026-12-05 22:36:27,126 | INFO | Dimension customers: 4
+2026-12-05 22:36:27,126 | INFO | Fact orders: 6
+2026-12-05 22:36:27,126 | INFO | Validation passed.
+2026-12-05 22:36:27,130 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 22:36:27,130 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 22:36:47,354 | INFO | =======================================================
+2026-12-05 22:36:47,354 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 22:36:47,354 | INFO | =======================================================
+2026-12-05 22:36:47,509 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 22:36:47,510 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 22:36:47,512 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 22:36:47,513 | INFO | PIPELINE VALIDATION
+2026-12-05 22:36:47,513 | INFO | Raw orders: 6
+2026-12-05 22:36:47,513 | INFO | Staging orders: 6
+2026-12-05 22:36:47,513 | INFO | Dimension customers: 4
+2026-12-05 22:36:47,513 | INFO | Fact orders: 6
+2026-12-05 22:36:47,513 | INFO | Validation passed.
+2026-12-05 22:36:47,516 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 22:36:47,516 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 22:41:32,533 | INFO | =======================================================
+2026-12-05 22:41:32,533 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 22:41:32,533 | INFO | =======================================================
+2026-12-05 22:41:32,611 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 22:41:32,612 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 22:41:32,614 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 22:41:32,615 | INFO | PIPELINE VALIDATION
+2026-12-05 22:41:32,615 | INFO | Raw orders: 6
+2026-12-05 22:41:32,615 | INFO | Staging orders: 6
+2026-12-05 22:41:32,615 | INFO | Dimension customers: 4
+2026-12-05 22:41:32,615 | INFO | Fact orders: 6
+2026-12-05 22:41:32,615 | INFO | Validation passed.
+2026-12-05 22:41:32,616 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 22:41:32,616 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 22:41:47,517 | INFO | =======================================================
+2026-12-05 22:41:47,517 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 22:41:47,517 | INFO | =======================================================
+2026-12-05 22:41:47,557 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 22:41:47,558 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 22:41:47,559 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 22:41:47,560 | INFO | PIPELINE VALIDATION
+2026-12-05 22:41:47,560 | INFO | Raw orders: 6
+2026-12-05 22:41:47,560 | INFO | Staging orders: 6
+2026-12-05 22:41:47,560 | INFO | Dimension customers: 4
+2026-12-05 22:41:47,560 | INFO | Fact orders: 6
+2026-12-05 22:41:47,560 | INFO | Validation passed.
+2026-12-05 22:41:47,565 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 22:41:47,566 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 22:46:47,148 | INFO | =======================================================
+2026-12-05 22:46:47,148 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 22:46:47,148 | INFO | =======================================================
+2026-12-05 22:46:47,338 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 22:46:47,339 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 22:46:47,341 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 22:46:47,342 | INFO | PIPELINE VALIDATION
+2026-12-05 22:46:47,342 | INFO | Raw orders: 6
+2026-12-05 22:46:47,342 | INFO | Staging orders: 6
+2026-12-05 22:46:47,342 | INFO | Dimension customers: 4
+2026-12-05 22:46:47,342 | INFO | Fact orders: 6
+2026-12-05 22:46:47,342 | INFO | Validation passed.
+2026-12-05 22:46:47,347 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 22:46:47,347 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 22:51:47,394 | INFO | =======================================================
+2026-12-05 22:51:47,394 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 22:51:47,394 | INFO | =======================================================
+2026-12-05 22:51:47,434 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 22:51:47,435 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 22:51:47,437 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 22:51:47,437 | INFO | PIPELINE VALIDATION
+2026-12-05 22:51:47,437 | INFO | Raw orders: 6
+2026-12-05 22:51:47,437 | INFO | Staging orders: 6
+2026-12-05 22:51:47,438 | INFO | Dimension customers: 4
+2026-12-05 22:51:47,438 | INFO | Fact orders: 6
+2026-12-05 22:51:47,438 | INFO | Validation passed.
+2026-12-05 22:51:47,443 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 22:51:47,443 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 22:56:47,204 | INFO | =======================================================
+2026-12-05 22:56:47,204 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 22:56:47,204 | INFO | =======================================================
+2026-12-05 22:56:47,255 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 22:56:47,256 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 22:56:47,258 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 22:56:47,258 | INFO | PIPELINE VALIDATION
+2026-12-05 22:56:47,258 | INFO | Raw orders: 6
+2026-12-05 22:56:47,258 | INFO | Staging orders: 6
+2026-12-05 22:56:47,259 | INFO | Dimension customers: 4
+2026-12-05 22:56:47,259 | INFO | Fact orders: 6
+2026-12-05 22:56:47,259 | INFO | Validation passed.
+2026-12-05 22:56:47,264 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 22:56:47,264 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 23:01:47,065 | INFO | =======================================================
+2026-12-05 23:01:47,066 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:01:47,066 | INFO | =======================================================
+2026-12-05 23:01:47,108 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:01:47,109 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:01:47,111 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:01:47,111 | INFO | PIPELINE VALIDATION
+2026-12-05 23:01:47,111 | INFO | Raw orders: 6
+2026-12-05 23:01:47,111 | INFO | Staging orders: 6
+2026-12-05 23:01:47,111 | INFO | Dimension customers: 4
+2026-12-05 23:01:47,111 | INFO | Fact orders: 6
+2026-12-05 23:01:47,112 | INFO | Validation passed.
+2026-12-05 23:01:47,114 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 23:01:47,114 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 23:06:47,370 | INFO | =======================================================
+2026-12-05 23:06:47,370 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:06:47,370 | INFO | =======================================================
+2026-12-05 23:06:47,433 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:06:47,434 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:06:47,437 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:06:47,437 | INFO | PIPELINE VALIDATION
+2026-12-05 23:06:47,437 | INFO | Raw orders: 6
+2026-12-05 23:06:47,437 | INFO | Staging orders: 6
+2026-12-05 23:06:47,437 | INFO | Dimension customers: 4
+2026-12-05 23:06:47,438 | INFO | Fact orders: 6
+2026-12-05 23:06:47,438 | INFO | Validation passed.
+2026-12-05 23:06:47,442 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 23:06:47,442 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 23:11:47,235 | INFO | =======================================================
+2026-12-05 23:11:47,235 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:11:47,235 | INFO | =======================================================
+2026-12-05 23:11:47,380 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:11:47,381 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:11:47,383 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:11:47,383 | INFO | PIPELINE VALIDATION
+2026-12-05 23:11:47,383 | INFO | Raw orders: 6
+2026-12-05 23:11:47,384 | INFO | Staging orders: 6
+2026-12-05 23:11:47,384 | INFO | Dimension customers: 4
+2026-12-05 23:11:47,384 | INFO | Fact orders: 6
+2026-12-05 23:11:47,384 | INFO | Validation passed.
+2026-12-05 23:11:47,388 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 23:11:47,388 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 23:16:47,339 | INFO | =======================================================
+2026-12-05 23:16:47,339 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:16:47,340 | INFO | =======================================================
+2026-12-05 23:16:47,379 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:16:47,380 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:16:47,382 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:16:47,383 | INFO | PIPELINE VALIDATION
+2026-12-05 23:16:47,383 | INFO | Raw orders: 6
+2026-12-05 23:16:47,383 | INFO | Staging orders: 6
+2026-12-05 23:16:47,383 | INFO | Dimension customers: 4
+2026-12-05 23:16:47,383 | INFO | Fact orders: 6
+2026-12-05 23:16:47,383 | INFO | Validation passed.
+2026-12-05 23:16:47,388 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 23:16:47,388 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 23:21:47,607 | INFO | =======================================================
+2026-12-05 23:21:47,607 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:21:47,608 | INFO | =======================================================
+2026-12-05 23:21:47,646 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:21:47,647 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:21:47,649 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:21:47,649 | INFO | PIPELINE VALIDATION
+2026-12-05 23:21:47,650 | INFO | Raw orders: 6
+2026-12-05 23:21:47,650 | INFO | Staging orders: 6
+2026-12-05 23:21:47,650 | INFO | Dimension customers: 4
+2026-12-05 23:21:47,650 | INFO | Fact orders: 6
+2026-12-05 23:21:47,650 | INFO | Validation passed.
+2026-12-05 23:21:47,654 | INFO | ETL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-05 23:21:47,654 | INFO | Final results: {'raw_orders': 6, 'staging_orders': 6, 'customers': 4, 'fact_orders': 6}
+2026-12-05 23:26:47,820 | INFO | =======================================================
+2026-12-05 23:26:47,823 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:26:47,823 | INFO | =======================================================
+2026-12-05 23:26:47,984 | ERROR | ETL PIPELINE FAILED
+Traceback (most recent call last):
+  File "D:\data-engineering\kafka-python-demo\run_pipeline.py", line 136, in main
+    execute_sql_file(conn, filename)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "D:\data-engineering\kafka-python-demo\run_pipeline.py", line 64, in execute_sql_file
+    cursor.execute(sql)
+    ~~~~~~~~~~~~~~^^^^^
+  File "D:\data-engineering\kafka-env\Lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UndefinedTable: relation "raw.quarantined_order_events" does not exist
+LINE 42:       FROM raw.quarantined_order_events q
+                    ^
+2026-12-05 23:29:56,477 | INFO | =======================================================
+2026-12-05 23:29:56,481 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:29:56,481 | INFO | =======================================================
+2026-12-05 23:29:56,521 | INFO | Pipeline run ID: 1
+2026-12-05 23:29:56,524 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 0
+2026-12-05 23:29:56,526 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:29:56,527 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:29:56,529 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:29:56,530 | INFO | PIPELINE VALIDATION
+2026-12-05 23:29:56,531 | INFO | Raw orders: 6
+2026-12-05 23:29:56,531 | INFO | Staging orders: 6
+2026-12-05 23:29:56,531 | INFO | Quarantined orders: 0
+2026-12-05 23:29:56,531 | INFO | Dimension customers: 4
+2026-12-05 23:29:56,532 | INFO | Fact orders: 6
+2026-12-05 23:29:56,532 | INFO | Validation passed.
+2026-12-05 23:29:56,534 | INFO | PIPELINE RUN 1 COMPLETED SUCCESSFULLY
+2026-12-05 23:29:56,534 | INFO | =======================================================
+2026-12-05 23:29:56,535 | INFO | ETL PIPELINE FINISHED
+2026-12-05 23:29:56,535 | INFO | =======================================================
+2026-12-05 23:31:47,177 | INFO | =======================================================
+2026-12-05 23:31:47,178 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:31:47,178 | INFO | =======================================================
+2026-12-05 23:31:47,225 | INFO | Pipeline run ID: 2
+2026-12-05 23:31:47,227 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 0
+2026-12-05 23:31:47,229 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:31:47,230 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:31:47,232 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:31:47,232 | INFO | PIPELINE VALIDATION
+2026-12-05 23:31:47,232 | INFO | Raw orders: 6
+2026-12-05 23:31:47,232 | INFO | Staging orders: 6
+2026-12-05 23:31:47,232 | INFO | Quarantined orders: 0
+2026-12-05 23:31:47,233 | INFO | Dimension customers: 4
+2026-12-05 23:31:47,233 | INFO | Fact orders: 6
+2026-12-05 23:31:47,233 | INFO | Validation passed.
+2026-12-05 23:31:47,234 | INFO | PIPELINE RUN 2 COMPLETED SUCCESSFULLY
+2026-12-05 23:31:47,234 | INFO | =======================================================
+2026-12-05 23:31:47,234 | INFO | ETL PIPELINE FINISHED
+2026-12-05 23:31:47,234 | INFO | =======================================================
+2026-12-05 23:33:13,307 | INFO | =======================================================
+2026-12-05 23:33:13,308 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:33:13,308 | INFO | =======================================================
+2026-12-05 23:33:13,349 | INFO | Pipeline run ID: 3
+2026-12-05 23:33:13,354 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-05 23:33:13,356 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:33:13,358 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:33:13,362 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:33:13,364 | INFO | PIPELINE VALIDATION
+2026-12-05 23:33:13,366 | INFO | Raw orders: 7
+2026-12-05 23:33:13,368 | INFO | Staging orders: 6
+2026-12-05 23:33:13,369 | INFO | Quarantined orders: 1
+2026-12-05 23:33:13,371 | INFO | Dimension customers: 4
+2026-12-05 23:33:13,373 | INFO | Fact orders: 6
+2026-12-05 23:33:13,373 | INFO | Validation passed.
+2026-12-05 23:33:13,374 | INFO | PIPELINE RUN 3 COMPLETED SUCCESSFULLY
+2026-12-05 23:33:13,375 | INFO | =======================================================
+2026-12-05 23:33:13,384 | INFO | ETL PIPELINE FINISHED
+2026-12-05 23:33:13,386 | INFO | =======================================================
+2026-12-05 23:36:47,432 | INFO | =======================================================
+2026-12-05 23:36:47,432 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:36:47,432 | INFO | =======================================================
+2026-12-05 23:36:47,597 | INFO | Pipeline run ID: 4
+2026-12-05 23:36:47,600 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-05 23:36:47,602 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:36:47,603 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:36:47,604 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:36:47,605 | INFO | PIPELINE VALIDATION
+2026-12-05 23:36:47,605 | INFO | Raw orders: 7
+2026-12-05 23:36:47,605 | INFO | Staging orders: 6
+2026-12-05 23:36:47,605 | INFO | Quarantined orders: 1
+2026-12-05 23:36:47,605 | INFO | Dimension customers: 4
+2026-12-05 23:36:47,605 | INFO | Fact orders: 6
+2026-12-05 23:36:47,605 | INFO | Validation passed.
+2026-12-05 23:36:47,606 | INFO | PIPELINE RUN 4 COMPLETED SUCCESSFULLY
+2026-12-05 23:36:47,606 | INFO | =======================================================
+2026-12-05 23:36:47,606 | INFO | ETL PIPELINE FINISHED
+2026-12-05 23:36:47,606 | INFO | =======================================================
+2026-12-05 23:41:47,597 | INFO | =======================================================
+2026-12-05 23:41:47,598 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:41:47,598 | INFO | =======================================================
+2026-12-05 23:41:47,654 | INFO | Pipeline run ID: 5
+2026-12-05 23:41:47,658 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-05 23:41:47,660 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:41:47,661 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:41:47,664 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:41:47,664 | INFO | PIPELINE VALIDATION
+2026-12-05 23:41:47,665 | INFO | Raw orders: 7
+2026-12-05 23:41:47,665 | INFO | Staging orders: 6
+2026-12-05 23:41:47,665 | INFO | Quarantined orders: 1
+2026-12-05 23:41:47,665 | INFO | Dimension customers: 4
+2026-12-05 23:41:47,665 | INFO | Fact orders: 6
+2026-12-05 23:41:47,665 | INFO | Validation passed.
+2026-12-05 23:41:47,667 | INFO | PIPELINE RUN 5 COMPLETED SUCCESSFULLY
+2026-12-05 23:41:47,667 | INFO | =======================================================
+2026-12-05 23:41:47,667 | INFO | ETL PIPELINE FINISHED
+2026-12-05 23:41:47,667 | INFO | =======================================================
+2026-12-05 23:46:47,232 | INFO | =======================================================
+2026-12-05 23:46:47,232 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:46:47,232 | INFO | =======================================================
+2026-12-05 23:46:47,283 | INFO | Pipeline run ID: 6
+2026-12-05 23:46:47,286 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-05 23:46:47,289 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:46:47,290 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:46:47,292 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:46:47,292 | INFO | PIPELINE VALIDATION
+2026-12-05 23:46:47,293 | INFO | Raw orders: 7
+2026-12-05 23:46:47,293 | INFO | Staging orders: 6
+2026-12-05 23:46:47,293 | INFO | Quarantined orders: 1
+2026-12-05 23:46:47,293 | INFO | Dimension customers: 4
+2026-12-05 23:46:47,293 | INFO | Fact orders: 6
+2026-12-05 23:46:47,293 | INFO | Validation passed.
+2026-12-05 23:46:47,294 | INFO | PIPELINE RUN 6 COMPLETED SUCCESSFULLY
+2026-12-05 23:46:47,294 | INFO | =======================================================
+2026-12-05 23:46:47,294 | INFO | ETL PIPELINE FINISHED
+2026-12-05 23:46:47,294 | INFO | =======================================================
+2026-12-05 23:48:13,799 | INFO | =======================================================
+2026-12-05 23:48:13,799 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:48:13,799 | INFO | =======================================================
+2026-12-05 23:48:13,843 | INFO | Pipeline run ID: 7
+2026-12-05 23:48:13,845 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-05 23:48:13,847 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:48:13,848 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:48:13,850 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:48:13,851 | INFO | PIPELINE VALIDATION
+2026-12-05 23:48:13,851 | INFO | Raw orders: 7
+2026-12-05 23:48:13,851 | INFO | Staging orders: 6
+2026-12-05 23:48:13,851 | INFO | Quarantined orders: 1
+2026-12-05 23:48:13,851 | INFO | Dimension customers: 4
+2026-12-05 23:48:13,851 | INFO | Fact orders: 6
+2026-12-05 23:48:13,851 | INFO | Validation passed.
+2026-12-05 23:48:13,852 | INFO | PIPELINE RUN 7 COMPLETED SUCCESSFULLY
+2026-12-05 23:48:13,853 | INFO | =======================================================
+2026-12-05 23:48:13,853 | INFO | ETL PIPELINE FINISHED
+2026-12-05 23:48:13,853 | INFO | =======================================================
+2026-12-05 23:48:21,033 | INFO | =======================================================
+2026-12-05 23:48:21,033 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:48:21,034 | INFO | =======================================================
+2026-12-05 23:48:21,079 | INFO | Pipeline run ID: 8
+2026-12-05 23:48:21,081 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-05 23:48:21,083 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:48:21,084 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:48:21,086 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:48:21,087 | INFO | PIPELINE VALIDATION
+2026-12-05 23:48:21,087 | INFO | Raw orders: 7
+2026-12-05 23:48:21,087 | INFO | Staging orders: 6
+2026-12-05 23:48:21,087 | INFO | Quarantined orders: 1
+2026-12-05 23:48:21,087 | INFO | Dimension customers: 4
+2026-12-05 23:48:21,087 | INFO | Fact orders: 6
+2026-12-05 23:48:21,087 | INFO | Validation passed.
+2026-12-05 23:48:21,088 | INFO | PIPELINE RUN 8 COMPLETED SUCCESSFULLY
+2026-12-05 23:48:21,088 | INFO | =======================================================
+2026-12-05 23:48:21,088 | INFO | ETL PIPELINE FINISHED
+2026-12-05 23:48:21,088 | INFO | =======================================================
+2026-12-05 23:51:47,044 | INFO | =======================================================
+2026-12-05 23:51:47,044 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:51:47,044 | INFO | =======================================================
+2026-12-05 23:51:47,086 | INFO | Pipeline run ID: 9
+2026-12-05 23:51:47,088 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-05 23:51:47,090 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:51:47,091 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:51:47,093 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:51:47,094 | INFO | PIPELINE VALIDATION
+2026-12-05 23:51:47,094 | INFO | Raw orders: 7
+2026-12-05 23:51:47,094 | INFO | Staging orders: 6
+2026-12-05 23:51:47,094 | INFO | Quarantined orders: 1
+2026-12-05 23:51:47,094 | INFO | Dimension customers: 4
+2026-12-05 23:51:47,094 | INFO | Fact orders: 6
+2026-12-05 23:51:47,094 | INFO | Validation passed.
+2026-12-05 23:51:47,095 | INFO | PIPELINE RUN 9 COMPLETED SUCCESSFULLY
+2026-12-05 23:51:47,095 | INFO | =======================================================
+2026-12-05 23:51:47,095 | INFO | ETL PIPELINE FINISHED
+2026-12-05 23:51:47,095 | INFO | =======================================================
+2026-12-05 23:56:47,150 | INFO | =======================================================
+2026-12-05 23:56:47,150 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-05 23:56:47,150 | INFO | =======================================================
+2026-12-05 23:56:47,198 | INFO | Pipeline run ID: 10
+2026-12-05 23:56:47,202 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-05 23:56:47,204 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-05 23:56:47,205 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-05 23:56:47,207 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-05 23:56:47,208 | INFO | PIPELINE VALIDATION
+2026-12-05 23:56:47,208 | INFO | Raw orders: 7
+2026-12-05 23:56:47,208 | INFO | Staging orders: 6
+2026-12-05 23:56:47,208 | INFO | Quarantined orders: 1
+2026-12-05 23:56:47,208 | INFO | Dimension customers: 4
+2026-12-05 23:56:47,208 | INFO | Fact orders: 6
+2026-12-05 23:56:47,208 | INFO | Validation passed.
+2026-12-05 23:56:47,209 | INFO | PIPELINE RUN 10 COMPLETED SUCCESSFULLY
+2026-12-05 23:56:47,209 | INFO | =======================================================
+2026-12-05 23:56:47,209 | INFO | ETL PIPELINE FINISHED
+2026-12-05 23:56:47,209 | INFO | =======================================================
+2026-12-06 00:01:47,089 | INFO | =======================================================
+2026-12-06 00:01:47,089 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 00:01:47,090 | INFO | =======================================================
+2026-12-06 00:01:47,137 | INFO | Pipeline run ID: 11
+2026-12-06 00:01:47,139 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 00:01:47,141 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 00:01:47,142 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 00:01:47,145 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 00:01:47,145 | INFO | PIPELINE VALIDATION
+2026-12-06 00:01:47,145 | INFO | Raw orders: 7
+2026-12-06 00:01:47,145 | INFO | Staging orders: 6
+2026-12-06 00:01:47,145 | INFO | Quarantined orders: 1
+2026-12-06 00:01:47,145 | INFO | Dimension customers: 4
+2026-12-06 00:01:47,145 | INFO | Fact orders: 6
+2026-12-06 00:01:47,145 | INFO | Validation passed.
+2026-12-06 00:01:47,152 | INFO | PIPELINE RUN 11 COMPLETED SUCCESSFULLY
+2026-12-06 00:01:47,152 | INFO | =======================================================
+2026-12-06 00:01:47,152 | INFO | ETL PIPELINE FINISHED
+2026-12-06 00:01:47,152 | INFO | =======================================================
+2026-12-06 00:06:46,926 | INFO | =======================================================
+2026-12-06 00:06:46,926 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 00:06:46,926 | INFO | =======================================================
+2026-12-06 00:06:46,968 | INFO | Pipeline run ID: 12
+2026-12-06 00:06:46,971 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 00:06:46,973 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 00:06:46,974 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 00:06:46,976 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 00:06:46,977 | INFO | PIPELINE VALIDATION
+2026-12-06 00:06:46,977 | INFO | Raw orders: 7
+2026-12-06 00:06:46,977 | INFO | Staging orders: 6
+2026-12-06 00:06:46,977 | INFO | Quarantined orders: 1
+2026-12-06 00:06:46,977 | INFO | Dimension customers: 4
+2026-12-06 00:06:46,977 | INFO | Fact orders: 6
+2026-12-06 00:06:46,977 | INFO | Validation passed.
+2026-12-06 00:06:46,978 | INFO | PIPELINE RUN 12 COMPLETED SUCCESSFULLY
+2026-12-06 00:06:46,978 | INFO | =======================================================
+2026-12-06 00:06:46,978 | INFO | ETL PIPELINE FINISHED
+2026-12-06 00:06:46,978 | INFO | =======================================================
+2026-12-06 00:11:47,026 | INFO | =======================================================
+2026-12-06 00:11:47,026 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 00:11:47,026 | INFO | =======================================================
+2026-12-06 00:11:47,182 | INFO | Pipeline run ID: 13
+2026-12-06 00:11:47,185 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 00:11:47,187 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 00:11:47,188 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 00:11:47,190 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 00:11:47,191 | INFO | PIPELINE VALIDATION
+2026-12-06 00:11:47,191 | INFO | Raw orders: 7
+2026-12-06 00:11:47,191 | INFO | Staging orders: 6
+2026-12-06 00:11:47,191 | INFO | Quarantined orders: 1
+2026-12-06 00:11:47,191 | INFO | Dimension customers: 4
+2026-12-06 00:11:47,191 | INFO | Fact orders: 6
+2026-12-06 00:11:47,191 | INFO | Validation passed.
+2026-12-06 00:11:47,192 | INFO | PIPELINE RUN 13 COMPLETED SUCCESSFULLY
+2026-12-06 00:11:47,192 | INFO | =======================================================
+2026-12-06 00:11:47,192 | INFO | ETL PIPELINE FINISHED
+2026-12-06 00:11:47,192 | INFO | =======================================================
+2026-12-06 00:16:46,977 | INFO | =======================================================
+2026-12-06 00:16:46,977 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 00:16:46,978 | INFO | =======================================================
+2026-12-06 00:16:47,137 | INFO | Pipeline run ID: 14
+2026-12-06 00:16:47,140 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 00:16:47,143 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 00:16:47,143 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 00:16:47,146 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 00:16:47,146 | INFO | PIPELINE VALIDATION
+2026-12-06 00:16:47,146 | INFO | Raw orders: 7
+2026-12-06 00:16:47,147 | INFO | Staging orders: 6
+2026-12-06 00:16:47,147 | INFO | Quarantined orders: 1
+2026-12-06 00:16:47,147 | INFO | Dimension customers: 4
+2026-12-06 00:16:47,147 | INFO | Fact orders: 6
+2026-12-06 00:16:47,147 | INFO | Validation passed.
+2026-12-06 00:16:47,148 | INFO | PIPELINE RUN 14 COMPLETED SUCCESSFULLY
+2026-12-06 00:16:47,148 | INFO | =======================================================
+2026-12-06 00:16:47,148 | INFO | ETL PIPELINE FINISHED
+2026-12-06 00:16:47,148 | INFO | =======================================================
+2026-12-06 00:21:47,075 | INFO | =======================================================
+2026-12-06 00:21:47,075 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 00:21:47,075 | INFO | =======================================================
+2026-12-06 00:21:47,116 | INFO | Pipeline run ID: 15
+2026-12-06 00:21:47,119 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 00:21:47,121 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 00:21:47,122 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 00:21:47,125 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 00:21:47,125 | INFO | PIPELINE VALIDATION
+2026-12-06 00:21:47,125 | INFO | Raw orders: 7
+2026-12-06 00:21:47,125 | INFO | Staging orders: 6
+2026-12-06 00:21:47,125 | INFO | Quarantined orders: 1
+2026-12-06 00:21:47,125 | INFO | Dimension customers: 4
+2026-12-06 00:21:47,125 | INFO | Fact orders: 6
+2026-12-06 00:21:47,125 | INFO | Validation passed.
+2026-12-06 00:21:47,126 | INFO | PIPELINE RUN 15 COMPLETED SUCCESSFULLY
+2026-12-06 00:21:47,127 | INFO | =======================================================
+2026-12-06 00:21:47,127 | INFO | ETL PIPELINE FINISHED
+2026-12-06 00:21:47,127 | INFO | =======================================================
+2026-12-06 00:26:46,989 | INFO | =======================================================
+2026-12-06 00:26:46,989 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 00:26:46,989 | INFO | =======================================================
+2026-12-06 00:26:47,146 | INFO | Pipeline run ID: 16
+2026-12-06 00:26:47,149 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 00:26:47,151 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 00:26:47,152 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 00:26:47,155 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 00:26:47,155 | INFO | PIPELINE VALIDATION
+2026-12-06 00:26:47,155 | INFO | Raw orders: 7
+2026-12-06 00:26:47,155 | INFO | Staging orders: 6
+2026-12-06 00:26:47,155 | INFO | Quarantined orders: 1
+2026-12-06 00:26:47,155 | INFO | Dimension customers: 4
+2026-12-06 00:26:47,155 | INFO | Fact orders: 6
+2026-12-06 00:26:47,155 | INFO | Validation passed.
+2026-12-06 00:26:47,157 | INFO | PIPELINE RUN 16 COMPLETED SUCCESSFULLY
+2026-12-06 00:26:47,157 | INFO | =======================================================
+2026-12-06 00:26:47,157 | INFO | ETL PIPELINE FINISHED
+2026-12-06 00:26:47,157 | INFO | =======================================================
+2026-12-06 00:31:47,002 | INFO | =======================================================
+2026-12-06 00:31:47,002 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 00:31:47,002 | INFO | =======================================================
+2026-12-06 00:31:47,149 | INFO | Pipeline run ID: 17
+2026-12-06 00:31:47,151 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 00:31:47,154 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 00:31:47,155 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 00:31:47,157 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 00:31:47,158 | INFO | PIPELINE VALIDATION
+2026-12-06 00:31:47,158 | INFO | Raw orders: 7
+2026-12-06 00:31:47,158 | INFO | Staging orders: 6
+2026-12-06 00:31:47,158 | INFO | Quarantined orders: 1
+2026-12-06 00:31:47,158 | INFO | Dimension customers: 4
+2026-12-06 00:31:47,158 | INFO | Fact orders: 6
+2026-12-06 00:31:47,158 | INFO | Validation passed.
+2026-12-06 00:31:47,159 | INFO | PIPELINE RUN 17 COMPLETED SUCCESSFULLY
+2026-12-06 00:31:47,159 | INFO | =======================================================
+2026-12-06 00:31:47,159 | INFO | ETL PIPELINE FINISHED
+2026-12-06 00:31:47,159 | INFO | =======================================================
+2026-12-06 00:36:47,088 | INFO | =======================================================
+2026-12-06 00:36:47,088 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 00:36:47,088 | INFO | =======================================================
+2026-12-06 00:36:47,135 | INFO | Pipeline run ID: 18
+2026-12-06 00:36:47,138 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 00:36:47,140 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 00:36:47,143 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 00:36:47,146 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 00:36:47,147 | INFO | PIPELINE VALIDATION
+2026-12-06 00:36:47,147 | INFO | Raw orders: 7
+2026-12-06 00:36:47,147 | INFO | Staging orders: 6
+2026-12-06 00:36:47,147 | INFO | Quarantined orders: 1
+2026-12-06 00:36:47,147 | INFO | Dimension customers: 4
+2026-12-06 00:36:47,147 | INFO | Fact orders: 6
+2026-12-06 00:36:47,147 | INFO | Validation passed.
+2026-12-06 00:36:47,149 | INFO | PIPELINE RUN 18 COMPLETED SUCCESSFULLY
+2026-12-06 00:36:47,149 | INFO | =======================================================
+2026-12-06 00:36:47,149 | INFO | ETL PIPELINE FINISHED
+2026-12-06 00:36:47,149 | INFO | =======================================================
+2026-12-06 00:41:47,006 | INFO | =======================================================
+2026-12-06 00:41:47,006 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 00:41:47,006 | INFO | =======================================================
+2026-12-06 00:41:47,163 | INFO | Pipeline run ID: 19
+2026-12-06 00:41:47,165 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 00:41:47,168 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 00:41:47,169 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 00:41:47,171 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 00:41:47,172 | INFO | PIPELINE VALIDATION
+2026-12-06 00:41:47,172 | INFO | Raw orders: 7
+2026-12-06 00:41:47,172 | INFO | Staging orders: 6
+2026-12-06 00:41:47,172 | INFO | Quarantined orders: 1
+2026-12-06 00:41:47,172 | INFO | Dimension customers: 4
+2026-12-06 00:41:47,172 | INFO | Fact orders: 6
+2026-12-06 00:41:47,172 | INFO | Validation passed.
+2026-12-06 00:41:47,173 | INFO | PIPELINE RUN 19 COMPLETED SUCCESSFULLY
+2026-12-06 00:41:47,173 | INFO | =======================================================
+2026-12-06 00:41:47,173 | INFO | ETL PIPELINE FINISHED
+2026-12-06 00:41:47,173 | INFO | =======================================================
+2026-12-06 00:46:47,185 | INFO | =======================================================
+2026-12-06 00:46:47,185 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 00:46:47,185 | INFO | =======================================================
+2026-12-06 00:46:47,349 | INFO | Pipeline run ID: 20
+2026-12-06 00:46:47,352 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 00:46:47,354 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 00:46:47,355 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 00:46:47,357 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 00:46:47,358 | INFO | PIPELINE VALIDATION
+2026-12-06 00:46:47,358 | INFO | Raw orders: 7
+2026-12-06 00:46:47,358 | INFO | Staging orders: 6
+2026-12-06 00:46:47,358 | INFO | Quarantined orders: 1
+2026-12-06 00:46:47,358 | INFO | Dimension customers: 4
+2026-12-06 00:46:47,358 | INFO | Fact orders: 6
+2026-12-06 00:46:47,358 | INFO | Validation passed.
+2026-12-06 00:46:47,359 | INFO | PIPELINE RUN 20 COMPLETED SUCCESSFULLY
+2026-12-06 00:46:47,359 | INFO | =======================================================
+2026-12-06 00:46:47,359 | INFO | ETL PIPELINE FINISHED
+2026-12-06 00:46:47,359 | INFO | =======================================================
+2026-12-06 00:51:47,213 | INFO | =======================================================
+2026-12-06 00:51:47,214 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 00:51:47,214 | INFO | =======================================================
+2026-12-06 00:51:47,273 | INFO | Pipeline run ID: 21
+2026-12-06 00:51:47,277 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 00:51:47,280 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 00:51:47,281 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 00:51:47,283 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 00:51:47,283 | INFO | PIPELINE VALIDATION
+2026-12-06 00:51:47,284 | INFO | Raw orders: 7
+2026-12-06 00:51:47,284 | INFO | Staging orders: 6
+2026-12-06 00:51:47,284 | INFO | Quarantined orders: 1
+2026-12-06 00:51:47,284 | INFO | Dimension customers: 4
+2026-12-06 00:51:47,284 | INFO | Fact orders: 6
+2026-12-06 00:51:47,284 | INFO | Validation passed.
+2026-12-06 00:51:47,285 | INFO | PIPELINE RUN 21 COMPLETED SUCCESSFULLY
+2026-12-06 00:51:47,285 | INFO | =======================================================
+2026-12-06 00:51:47,285 | INFO | ETL PIPELINE FINISHED
+2026-12-06 00:51:47,285 | INFO | =======================================================
+2026-12-06 00:56:47,351 | INFO | =======================================================
+2026-12-06 00:56:47,352 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 00:56:47,352 | INFO | =======================================================
+2026-12-06 00:56:47,517 | INFO | Pipeline run ID: 22
+2026-12-06 00:56:47,520 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 00:56:47,523 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 00:56:47,524 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 00:56:47,526 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 00:56:47,527 | INFO | PIPELINE VALIDATION
+2026-12-06 00:56:47,527 | INFO | Raw orders: 7
+2026-12-06 00:56:47,527 | INFO | Staging orders: 6
+2026-12-06 00:56:47,527 | INFO | Quarantined orders: 1
+2026-12-06 00:56:47,527 | INFO | Dimension customers: 4
+2026-12-06 00:56:47,527 | INFO | Fact orders: 6
+2026-12-06 00:56:47,527 | INFO | Validation passed.
+2026-12-06 00:56:47,529 | INFO | PIPELINE RUN 22 COMPLETED SUCCESSFULLY
+2026-12-06 00:56:47,529 | INFO | =======================================================
+2026-12-06 00:56:47,529 | INFO | ETL PIPELINE FINISHED
+2026-12-06 00:56:47,529 | INFO | =======================================================
+2026-12-06 01:01:47,300 | INFO | =======================================================
+2026-12-06 01:01:47,301 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 01:01:47,301 | INFO | =======================================================
+2026-12-06 01:01:47,381 | INFO | Pipeline run ID: 23
+2026-12-06 01:01:47,386 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 01:01:47,390 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 01:01:47,391 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 01:01:47,394 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 01:01:47,394 | INFO | PIPELINE VALIDATION
+2026-12-06 01:01:47,394 | INFO | Raw orders: 7
+2026-12-06 01:01:47,394 | INFO | Staging orders: 6
+2026-12-06 01:01:47,394 | INFO | Quarantined orders: 1
+2026-12-06 01:01:47,394 | INFO | Dimension customers: 4
+2026-12-06 01:01:47,394 | INFO | Fact orders: 6
+2026-12-06 01:01:47,394 | INFO | Validation passed.
+2026-12-06 01:01:47,396 | INFO | PIPELINE RUN 23 COMPLETED SUCCESSFULLY
+2026-12-06 01:01:47,396 | INFO | =======================================================
+2026-12-06 01:01:47,396 | INFO | ETL PIPELINE FINISHED
+2026-12-06 01:01:47,396 | INFO | =======================================================
+2026-12-06 01:06:47,309 | INFO | =======================================================
+2026-12-06 01:06:47,309 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 01:06:47,310 | INFO | =======================================================
+2026-12-06 01:06:47,377 | INFO | Pipeline run ID: 24
+2026-12-06 01:06:47,381 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 01:06:47,384 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 01:06:47,386 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 01:06:47,389 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 01:06:47,389 | INFO | PIPELINE VALIDATION
+2026-12-06 01:06:47,389 | INFO | Raw orders: 7
+2026-12-06 01:06:47,389 | INFO | Staging orders: 6
+2026-12-06 01:06:47,389 | INFO | Quarantined orders: 1
+2026-12-06 01:06:47,389 | INFO | Dimension customers: 4
+2026-12-06 01:06:47,389 | INFO | Fact orders: 6
+2026-12-06 01:06:47,389 | INFO | Validation passed.
+2026-12-06 01:06:47,391 | INFO | PIPELINE RUN 24 COMPLETED SUCCESSFULLY
+2026-12-06 01:06:47,391 | INFO | =======================================================
+2026-12-06 01:06:47,391 | INFO | ETL PIPELINE FINISHED
+2026-12-06 01:06:47,391 | INFO | =======================================================
+2026-12-06 01:11:47,424 | INFO | =======================================================
+2026-12-06 01:11:47,425 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 01:11:47,425 | INFO | =======================================================
+2026-12-06 01:11:47,612 | INFO | Pipeline run ID: 25
+2026-12-06 01:11:47,615 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 01:11:47,618 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 01:11:47,619 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 01:11:47,622 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 01:11:47,623 | INFO | PIPELINE VALIDATION
+2026-12-06 01:11:47,623 | INFO | Raw orders: 7
+2026-12-06 01:11:47,623 | INFO | Staging orders: 6
+2026-12-06 01:11:47,623 | INFO | Quarantined orders: 1
+2026-12-06 01:11:47,623 | INFO | Dimension customers: 4
+2026-12-06 01:11:47,623 | INFO | Fact orders: 6
+2026-12-06 01:11:47,623 | INFO | Validation passed.
+2026-12-06 01:11:47,624 | INFO | PIPELINE RUN 25 COMPLETED SUCCESSFULLY
+2026-12-06 01:11:47,624 | INFO | =======================================================
+2026-12-06 01:11:47,624 | INFO | ETL PIPELINE FINISHED
+2026-12-06 01:11:47,624 | INFO | =======================================================
+2026-12-06 01:16:47,102 | INFO | =======================================================
+2026-12-06 01:16:47,103 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 01:16:47,103 | INFO | =======================================================
+2026-12-06 01:16:47,151 | INFO | Pipeline run ID: 26
+2026-12-06 01:16:47,154 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 01:16:47,157 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 01:16:47,158 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 01:16:47,161 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 01:16:47,161 | INFO | PIPELINE VALIDATION
+2026-12-06 01:16:47,161 | INFO | Raw orders: 7
+2026-12-06 01:16:47,161 | INFO | Staging orders: 6
+2026-12-06 01:16:47,161 | INFO | Quarantined orders: 1
+2026-12-06 01:16:47,161 | INFO | Dimension customers: 4
+2026-12-06 01:16:47,161 | INFO | Fact orders: 6
+2026-12-06 01:16:47,161 | INFO | Validation passed.
+2026-12-06 01:16:47,163 | INFO | PIPELINE RUN 26 COMPLETED SUCCESSFULLY
+2026-12-06 01:16:47,163 | INFO | =======================================================
+2026-12-06 01:16:47,163 | INFO | ETL PIPELINE FINISHED
+2026-12-06 01:16:47,163 | INFO | =======================================================
+2026-12-06 01:21:46,916 | INFO | =======================================================
+2026-12-06 01:21:46,917 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 01:21:46,917 | INFO | =======================================================
+2026-12-06 01:21:46,959 | INFO | Pipeline run ID: 27
+2026-12-06 01:21:46,962 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 01:21:46,964 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 01:21:46,965 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 01:21:46,968 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 01:21:46,968 | INFO | PIPELINE VALIDATION
+2026-12-06 01:21:46,968 | INFO | Raw orders: 7
+2026-12-06 01:21:46,968 | INFO | Staging orders: 6
+2026-12-06 01:21:46,968 | INFO | Quarantined orders: 1
+2026-12-06 01:21:46,968 | INFO | Dimension customers: 4
+2026-12-06 01:21:46,968 | INFO | Fact orders: 6
+2026-12-06 01:21:46,968 | INFO | Validation passed.
+2026-12-06 01:21:46,969 | INFO | PIPELINE RUN 27 COMPLETED SUCCESSFULLY
+2026-12-06 01:21:46,969 | INFO | =======================================================
+2026-12-06 01:21:46,969 | INFO | ETL PIPELINE FINISHED
+2026-12-06 01:21:46,970 | INFO | =======================================================
+2026-12-06 01:26:47,145 | INFO | =======================================================
+2026-12-06 01:26:47,146 | INFO | STARTING E-COMMERCE ETL PIPELINE
+2026-12-06 01:26:47,146 | INFO | =======================================================
+2026-12-06 01:26:47,201 | INFO | Pipeline run ID: 28
+2026-12-06 01:26:47,204 | INFO | 14_validate_and_quarantine.sql completed | Rows affected: 1
+2026-12-06 01:26:47,206 | INFO | 10_incremental_raw_to_staging.sql completed | Rows affected: 0
+2026-12-06 01:26:47,207 | INFO | 11_incremental_load_dimensions.sql completed | Rows affected: 0
+2026-12-06 01:26:47,210 | INFO | 12_incremental_load_facts.sql completed | Rows affected: 0
+2026-12-06 01:26:47,210 | INFO | PIPELINE VALIDATION
+2026-12-06 01:26:47,210 | INFO | Raw orders: 7
+2026-12-06 01:26:47,210 | INFO | Staging orders: 6
+2026-12-06 01:26:47,210 | INFO | Quarantined orders: 1
+2026-12-06 01:26:47,210 | INFO | Dimension customers: 4
+2026-12-06 01:26:47,210 | INFO | Fact orders: 6
+2026-12-06 01:26:47,210 | INFO | Validation passed.
+2026-12-06 01:26:47,211 | INFO | PIPELINE RUN 28 COMPLETED SUCCESSFULLY
+2026-12-06 01:26:47,211 | INFO | =======================================================
+2026-12-06 01:26:47,211 | INFO | ETL PIPELINE FINISHED
+2026-12-06 01:26:47,211 | INFO | =======================================================
