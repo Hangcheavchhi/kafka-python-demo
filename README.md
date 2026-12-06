@@ -50,6 +50,14 @@ kafka-python-demo/
 7. `07_load_dimensions.sql`
 8. `08_load_facts.sql`
 9. `09_warehouse_validation.sql`
+10. `110_incremental_raw_to_staging.sql`
+11. `11_incremental_load_dimensions.sql`
+12. `12_incremental_load_facts.sql`
+13. `13_create_quarantine.sql`
+14. `14_validate_and_quarantine.sql`
+15. `15_create_pipeline_run_history.sql`
+16. `16_pipeline_monitoring.sql`
+17. `17_create_powerbi_views.sql`
 
 These scripts document the database work already performed. Scripts 1–3 create objects; scripts 4, 7, and 8 load/transform data; scripts 5 and 9 validate it.
 
@@ -90,22 +98,19 @@ Schemas: `raw`, `stg`, `analytics`
 
 See the numbered SQL scripts in `../sql/`. Run schema/table creation scripts before transformation and loading scripts.
 
+```mermaid
 flowchart TD
     A["Python Producer"] -->|Publish order events| B["Apache Kafka"]
     B -->|Consume messages| C["Python Consumer"]
-    C -->|Insert events| D[("PostgreSQL<br/>Raw Layer")]
-
+    C -->|Insert events| D[("PostgreSQL Raw Layer")]
     D --> E["Scheduled ETL<br/>Every 5 Minutes"]
-
     E --> F["Data Quality Validation"]
-    F -->|Invalid records| G[("Quarantine Table")]
-    F -->|Valid records| H[("Staging Layer")]
-
+    F -->|Invalid records| G(["Quarantine Table"])
+    F -->|Valid records| H(["Staging Layer"])
     H --> I["Load Dimensions"]
     H --> J["Load Facts"]
-
-    I --> K[("Analytics Warehouse")]
+    I --> K(["Analytics Warehouse"])
     J --> K
-
     K --> L["Reporting Views"]
     L --> M["Power BI Dashboard"]
+```
