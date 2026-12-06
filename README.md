@@ -89,3 +89,23 @@ Database: `ecommerce_streaming`
 Schemas: `raw`, `stg`, `analytics`
 
 See the numbered SQL scripts in `../sql/`. Run schema/table creation scripts before transformation and loading scripts.
+
+flowchart TD
+    A["Python Producer"] -->|Publish order events| B["Apache Kafka"]
+    B -->|Consume messages| C["Python Consumer"]
+    C -->|Insert events| D[("PostgreSQL<br/>Raw Layer")]
+
+    D --> E["Scheduled ETL<br/>Every 5 Minutes"]
+
+    E --> F["Data Quality Validation"]
+    F -->|Invalid records| G[("Quarantine Table")]
+    F -->|Valid records| H[("Staging Layer")]
+
+    H --> I["Load Dimensions"]
+    H --> J["Load Facts"]
+
+    I --> K[("Analytics Warehouse")]
+    J --> K
+
+    K --> L["Reporting Views"]
+    L --> M["Power BI Dashboard"]
