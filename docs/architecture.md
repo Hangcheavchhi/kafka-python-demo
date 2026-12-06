@@ -19,22 +19,19 @@ The consumer commits the PostgreSQL transaction before committing the Kafka offs
 This is a basic at-least-once ingestion pattern, not an atomic transaction spanning Kafka and PostgreSQL.
 
 
+```mermaid
 flowchart TD
     A["Python Producer"] -->|Publish order events| B["Apache Kafka"]
     B -->|Consume messages| C["Python Consumer"]
-    C -->|Insert events| D[("PostgreSQL<br/>Raw Layer")]
-
+    C -->|Insert events| D[("PostgreSQL Raw Layer")]
     D --> E["Scheduled ETL<br/>Every 5 Minutes"]
-
     E --> F["Data Quality Validation"]
-    F -->|Invalid records| G[("Quarantine Table")]
-    F -->|Valid records| H[("Staging Layer")]
-
+    F -->|Invalid records| G(["Quarantine Table"])
+    F -->|Valid records| H(["Staging Layer"])
     H --> I["Load Dimensions"]
     H --> J["Load Facts"]
-
-    I --> K[("Analytics Warehouse")]
+    I --> K(["Analytics Warehouse"])
     J --> K
-
     K --> L["Reporting Views"]
     L --> M["Power BI Dashboard"]
+```
