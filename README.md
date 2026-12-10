@@ -84,6 +84,8 @@ python -m pip install confluent-kafka "psycopg[binary]"
 ```
 
 ## Start Kafka
+Make sure to set a default 1 GB heap:
+$env:KAFKA_HEAP_OPTS = "-Xmx1G -Xms1G"
 ```powershell
 cd "D:\data-engineering\kafka_2.13-4.4.0"
 .\bin\windows\kafka-server-start.bat .\config\server.properties
